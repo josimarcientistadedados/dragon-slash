@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Dragon Slash</title>
+<link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/gameplay.css"><link rel="stylesheet" href="css/animations.css">
+</head><body>
+<div id="app" class="touch">
+  <canvas id="c" width="540" height="960"></canvas>
+
+  <div id="menu" class="screen">
+    <img id="menu-dragon" class="bob" src="assets/dragon/dragon_head_open.png" alt="">
+    <h1 class="title">DRAGON<br>SLASH</h1>
+    <div class="best"><span>🏆 MELHOR PONTUAÇÃO</span><b id="menu-best">0</b></div>
+    <button class="btn play desk-only" id="btn-play">⚔ JOGAR</button>
+    <div id="tap-play" class="touch-only">TAP TO PLAY</div>
+    <button class="btn rec" id="btn-rec">🏆 RECORDES</button>
+    <div id="ctrl-info" class="desk-only"><div>🖱 BOTÃO <b>ESQUERDO</b> = CORTA À ESQUERDA</div><div>🖱 BOTÃO <b>DIREITO</b> = CORTA À DIREITA</div><div class="sub">TECLADO: ← → ou A / D · ESPAÇO / ENTER JOGA</div></div>
+    <img id="menu-ninja" class="bob2" src="assets/ninja/ninja_idle.png" alt="">
+  </div>
+
+  <div id="records" class="screen dim">
+    <h2 class="h2">🏆 RECORDES</h2>
+    <ol id="rec-list"></ol>
+    <button class="btn rec" id="btn-rec-back">VOLTAR</button>
+  </div>
+
+  <button id="btn-mute" aria-label="Som" type="button">🔊</button>
+  <div id="hud">
+    <div id="score">0</div>
+    <div id="timebar"><div id="timefill"></div></div>
+    <div id="stage"></div>
+  </div>
+  <div id="hint-l" class="hint">◀</div><div id="hint-r" class="hint">▶</div>
+
+  <div id="over" class="screen dim">
+    <h2 class="h2 red">GAME OVER</h2>
+    <div class="lbl">PONTUAÇÃO</div><div id="over-score" class="big">0</div>
+    <div class="lbl">MELHOR PONTUAÇÃO</div><div id="over-best" class="mid">0</div>
+    <div id="over-new" class="newrec">NOVO RECORDE!</div>
+    <button class="btn play" id="btn-retry">TENTAR NOVAMENTE</button>
+    <button class="btn rec" id="btn-menu">MENU INICIAL</button>
+  </div>
+</div>
+<script src="js/score.js"></script><script src="js/timer.js"></script>
+<script src="js/records.js"></script><script src="js/effects.js"></script><script src="js/music.js"></script>
+<script src="js/dragon.js"></script><script src="js/ninja.js"></script>
+<script src="js/combat.js"></script><script src="js/game.js"></script>
+<script src="js/main.js"></script>
+</body></html>
